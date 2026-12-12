@@ -22,6 +22,17 @@
 - 📍 India
 
 ---
+## Open Source Contributions
+
+### [HoloViz / Lumen](https://github.com/holoviz/lumen) (NumFOCUS)
+Contributing to `lumen.ai` with a focus on agent reliability, SQL lineage, and defensive LLM output handling.
+
+- **SQLGlot Column Lineage ([#2124](https://github.com/holoviz/lumen/pull/2124)):** Implemented column-level SQL lineage tracking across `SQLAgent` and `SQLEditor`.
+- **Plan Provenance in `ValidationAgent` ([#2081](https://github.com/holoviz/lumen/pull/2081)):** Replaced keyword-based heuristics with deterministic plan provenance to improve validation accuracy.
+- **Validation & Smaller-LLM Reliability ([#2074](https://github.com/holoviz/lumen/pull/2074), [#2065](https://github.com/holoviz/lumen/pull/2065)):** Fixed `ValidationAgent` edge cases for better stability with smaller models such as Gemini 2.5 Flash.
+- **Defensive Visualization Parsing ([#2055](https://github.com/holoviz/lumen/pull/2055)):** Hardened temporal handling in `VegaLiteView` against inconsistent LLM-generated specs.
+
+> **Currently in review:** Row-level explanations ([#2086](https://github.com/holoviz/lumen/pull/2086)) · Dynamic pagination for pipeline/SQL previews ([#2264](https://github.com/holoviz/lumen/pull/2264))
 
 ### 🛠️ Tech Stack
 
@@ -57,12 +68,6 @@
 | [Voice-Agent](https://github.com/DevForge255/Voice_Agent-) | AI agent that can pick and handle calls | Python |
 | [LLM-Wiki](https://github.com/DevForge255/LLM-Wiki-) | RAG alternative inspired by Andrej Karpathy | Python |
 | [Website NMAP Agent](https://github.com/DevForge255/Website_nmap_scanning_Agent) | AI-powered network scanning agent | Python |
-
----
-
-### 🌟 Open Source Contributions
-
-- ✅ **[holoviz/lumen #2081](https://github.com/holoviz/lumen/pull/2081)** — Replaced keyword heuristics with plan provenance for stale context tagging in ValidationAgent
 
 ---
 
